@@ -7,15 +7,15 @@ const root = new URL('..', import.meta.url).pathname;
 const frames = [
   { name: 'keyling', stack: 'Swift · macOS', line: 'Agent guardrails, a secrets vault and a stealer watch', accent: '#4C8DFF', isPick: true },
   { name: 'shipyard', stack: 'Claude Code plugin', line: 'Plan hard, build quietly, ship small', accent: '#f2b630' },
-  { name: 'nocturne', stack: 'React · Tone.js', line: 'Endless generative music, synthesized live', accent: '#C79A5E' },
-  { name: 'nimbus', stack: 'Vue 3 · Vite', line: 'Multi-model weather that shows the spread', accent: '#6ea8ff' },
   { name: 'scopa-tracker', stack: 'PWA', line: 'Score tracker for the card game Scopa', accent: '#EC6F63' },
-  { name: 'occam', stack: 'Claude Code plugin', line: 'Cut what the change didn’t need', accent: '#F0C880' },
-  { name: 'drift', stack: 'Claude Code plugin', line: 'Catch the comments that lie', accent: '#9FBBCD' },
-  { name: 'echo', stack: 'Claude Code plugin', line: 'Find what the codebase says twice', accent: '#EAF1F5' },
   { name: 'homebase', stack: 'React · Workers', line: 'Shopping, chores and recipes on one phone', accent: '#ff6a3d', isPrivate: true },
   { name: 'lanboard', stack: 'React · Workers', line: 'Scores, rounds and stats for a LAN party', accent: '#ff5f7a', isPrivate: true },
   { name: 'crowsnest', stack: 'Node · Discord', line: 'Release watch for the mobile stack', accent: '#E0559A', isPrivate: true },
+  { name: 'nocturne', stack: 'React · Tone.js', line: 'Endless generative music, synthesized live', accent: '#C79A5E' },
+  { name: 'nimbus', stack: 'Vue 3 · Vite', line: 'Multi-model weather that shows the spread', accent: '#6ea8ff' },
+  { name: 'occam', stack: 'Claude Code plugin', line: 'Cut what the change didn’t need', accent: '#F0C880' },
+  { name: 'drift', stack: 'Claude Code plugin', line: 'Catch the comments that lie', accent: '#9FBBCD' },
+  { name: 'echo', stack: 'Claude Code plugin', line: 'Find what the codebase says twice', accent: '#EAF1F5' },
 ];
 
 const themes = {
@@ -39,14 +39,14 @@ function header(t) {
   let columns = '';
   for (let x = W / 12; x < W; x += W / 12) columns += `<line x1="${x}" y1="0" x2="${x}" y2="${H}" stroke="${t.grid}"/>`;
   const swatches = frames.map((f, i) => `<rect x="${806 - (frames.length - i) * 9}" y="244" width="6" height="14" fill="${f.accent}"/>`).join('');
-  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" role="img" aria-label="Jan Arnemann, front-end developer at ilert">
+  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" role="img" aria-label="Jan Arnemann, product engineer at ilert">
 <style>.cursor{animation:blink 1.2s steps(1) infinite}@keyframes blink{50%{opacity:0}}@media (prefers-reduced-motion:reduce){.cursor{animation:none}}</style>
 <rect x=".5" y=".5" width="${W - 1}" height="${H - 1}" rx="6" fill="${t.paper}" stroke="${t.hair}"/>
 ${columns}
 <line x1="0" y1="56" x2="${W}" y2="56" stroke="${t.hair}"/>
 <line x1="0" y1="${H - 56}" x2="${W}" y2="${H - 56}" stroke="${t.hair}"/>
 <text x="24" y="36" font-family="${MONO}" font-size="16" fill="${t.soft}" letter-spacing="1">SPECIMEN · JAN-ARN</text>
-<text x="${W - 24}" y="36" text-anchor="end" font-family="${MONO}" font-size="16" fill="${t.soft}">front-end @ ilert</text>
+<text x="${W - 24}" y="36" text-anchor="end" font-family="${MONO}" font-size="16" fill="${t.soft}">product engineer @ ilert</text>
 <text x="20" y="170" font-family="${SANS}" font-size="112" font-weight="700" letter-spacing="-5" fill="${t.ink}">Jan</text>
 <text x="20" y="262" font-family="${SANS}" font-size="112" font-weight="300" letter-spacing="-5" fill="${t.ink}">Arnemann<tspan class="cursor" font-weight="200">|</tspan></text>
 <line x1="20" y1="170" x2="500" y2="170" stroke="${t.mark}" stroke-dasharray="3 3"/>
@@ -91,18 +91,10 @@ function frameCard(f, i, t) {
 </svg>`;
 }
 
-function emptyFrame(t) {
-  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="-12 -12 824 312" width="824" height="312" role="img" aria-label="Empty frame: the next one goes here">
-<rect x=".5" y=".5" width="799" height="199" rx="6" fill="none" stroke="${t.hair}" stroke-dasharray="6 6"/>
-<text x="26" y="244" font-family="${MONO}" font-size="22" fill="${t.soft}">№ ${number(frames.length)}</text>
-<text x="0" y="286" font-family="${SANS}" font-size="25" fill="${t.soft}">The next one goes here.</text>
-</svg>`;
-}
 
 mkdirSync(`${root}assets/frames`, { recursive: true });
 for (const [themeName, t] of Object.entries(themes)) {
   writeFileSync(`${root}assets/header-${themeName}.svg`, header(t));
   writeFileSync(`${root}assets/sheet-${themeName}.svg`, sheetRule(t));
   frames.forEach((f, i) => writeFileSync(`${root}assets/frames/${f.name}-${themeName}.svg`, frameCard(f, i, t)));
-  writeFileSync(`${root}assets/frames/empty-${themeName}.svg`, emptyFrame(t));
 }
