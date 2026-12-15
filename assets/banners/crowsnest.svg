@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-label="crowsnest — release watch for the mobile stack, straight to Discord">
+  <defs><radialGradient id="flare" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#E0559A" stop-opacity="0.75"/><stop offset="0.45" stop-color="#E0559A" stop-opacity="0.2"/><stop offset="1" stop-color="#E0559A" stop-opacity="0"/></radialGradient><clipPath id="frame"><rect width="1200" height="300"/></clipPath></defs>
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="300" fill="#0A1A2A"/>
+    <path d="M48,0 V300 M96,0 V300 M144,0 V300 M192,0 V300 M240,0 V300 M288,0 V300 M336,0 V300 M384,0 V300 M432,0 V300 M480,0 V300 M528,0 V300 M576,0 V300 M624,0 V300 M672,0 V300 M720,0 V300 M768,0 V300 M816,0 V300 M864,0 V300 M912,0 V300 M960,0 V300 M1008,0 V300 M1056,0 V300 M1104,0 V300 M1152,0 V300 M0,48 H1200 M0,96 H1200 M0,144 H1200 M0,192 H1200 M0,240 H1200 M0,288 H1200" stroke="#E8DCC4" stroke-width="0.6" opacity="0.055" fill="none"/>
+
+    <!-- charted depths -->
+    <text x="664" y="62" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#8FA6B4" opacity="0.5">47</text>
+    <text x="1104" y="78" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#8FA6B4" opacity="0.5">12</text>
+    <text x="742" y="246" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#8FA6B4" opacity="0.5">9</text>
+    <text x="1136" y="224" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#8FA6B4" opacity="0.5">33</text>
+    <text x="612" y="168" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#8FA6B4" opacity="0.4">21</text>
+    <text x="1040" y="268" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#8FA6B4" opacity="0.4">17</text>
+    <text x="852" y="268" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#8FA6B4" opacity="0.35">28</text>
+    <text x="990" y="46" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#8FA6B4" opacity="0.4">6</text>
+
+    <!-- the plotted approach: three fixes, converging on the light -->
+    <path d="M556,262 C612,246 616,226 644,206 C672,186 686,168 708,140" fill="none" stroke="#E8DCC4" stroke-width="1.3" opacity="0.5" stroke-dasharray="7 6">
+      <animate attributeName="stroke-dashoffset" values="26;0" dur="3.2s" repeatCount="indefinite"/>
+    </path>
+    <g fill="none" stroke="#E8DCC4" stroke-width="1.1" opacity="0.62">
+      <circle cx="556" cy="262" r="3.4"/><circle cx="644" cy="206" r="3.4"/>
+    </g>
+
+    <!-- bearing rings -->
+    <g fill="none" stroke="#E8DCC4" opacity="0.2">
+      <circle cx="928" cy="144" r="140" stroke-width="0.8" stroke-dasharray="3 8"/>
+      <circle cx="928" cy="144" r="186" stroke-width="0.8" stroke-dasharray="3 8"/>
+    </g>
+
+    <circle cx="928" cy="144" r="102" fill="none" stroke="#E8DCC4" stroke-width="0.9" opacity="0.5"/>
+    <circle cx="928" cy="144" r="93" fill="none" stroke="#E8DCC4" stroke-width="0.6" opacity="0.35"/>
+    <path d="M928,42 L928,51 M936.89,42.39 L936.58,45.87 M945.71,43.55 L944.67,49.46 M954.4,45.48 L953.49,48.86 M962.89,48.15 L960.83,53.79 M971.11,51.56 L969.63,54.73 M979,55.67 L974.5,63.46 M986.5,60.45 L984.5,63.31 M993.56,65.86 L989.71,70.46 M1000.12,71.88 L997.65,74.35 M1006.14,78.44 L1001.54,82.29 M1011.55,85.5 L1008.69,87.5 M1016.33,93 L1008.54,97.5 M1020.44,100.89 L1017.27,102.37 M1023.85,109.11 L1018.21,111.17 M1026.52,117.6 L1023.14,118.51 M1028.45,126.29 L1022.54,127.33 M1029.61,135.11 L1026.13,135.42 M1030,144 L1021,144 M1029.61,152.89 L1026.13,152.58 M1028.45,161.71 L1022.54,160.67 M1026.52,170.4 L1023.14,169.49 M1023.85,178.89 L1018.21,176.83 M1020.44,187.11 L1017.27,185.63 M1016.33,195 L1008.54,190.5 M1011.55,202.5 L1008.69,200.5 M1006.14,209.56 L1001.54,205.71 M1000.12,216.12 L997.65,213.65 M993.56,222.14 L989.71,217.54 M986.5,227.55 L984.5,224.69 M979,232.33 L974.5,224.54 M971.11,236.44 L969.63,233.27 M962.89,239.85 L960.83,234.21 M954.4,242.52 L953.49,239.14 M945.71,244.45 L944.67,238.54 M936.89,245.61 L936.58,242.13 M928,246 L928,237 M919.11,245.61 L919.42,242.13 M910.29,244.45 L911.33,238.54 M901.6,242.52 L902.51,239.14 M893.11,239.85 L895.17,234.21 M884.89,236.44 L886.37,233.27 M877,232.33 L881.5,224.54 M869.5,227.55 L871.5,224.69 M862.44,222.14 L866.29,217.54 M855.88,216.12 L858.35,213.65 M849.86,209.56 L854.46,205.71 M844.45,202.5 L847.31,200.5 M839.67,195 L847.46,190.5 M835.56,187.11 L838.73,185.63 M832.15,178.89 L837.79,176.83 M829.48,170.4 L832.86,169.49 M827.55,161.71 L833.46,160.67 M826.39,152.89 L829.87,152.58 M826,144 L835,144 M826.39,135.11 L829.87,135.42 M827.55,126.29 L833.46,127.33 M829.48,117.6 L832.86,118.51 M832.15,109.11 L837.79,111.17 M835.56,100.89 L838.73,102.37 M839.67,93 L847.46,97.5 M844.45,85.5 L847.31,87.5 M849.86,78.44 L854.46,82.29 M855.88,71.88 L858.35,74.35 M862.44,65.86 L866.29,70.46 M869.5,60.45 L871.5,63.31 M877,55.67 L881.5,63.46 M884.89,51.56 L886.37,54.73 M893.11,48.15 L895.17,53.79 M901.6,45.48 L902.51,48.86 M910.29,43.55 L911.33,49.46 M919.11,42.39 L919.42,45.87" stroke="#E8DCC4" stroke-width="0.8" opacity="0.45" fill="none"/>
+    <path d="M928,144 L922.62,138.62 L961.63,110.37 Z" fill="#E8DCC4" opacity="0.88"/>
+    <path d="M928,144 L933.38,149.38 L961.63,110.37 Z" fill="none" stroke="#E8DCC4" stroke-width="0.9" opacity="0.6"/>
+    <path d="M928,144 L933.38,138.62 L961.63,177.63 Z" fill="#E8DCC4" opacity="0.88"/>
+    <path d="M928,144 L922.62,149.38 L961.63,177.63 Z" fill="none" stroke="#E8DCC4" stroke-width="0.9" opacity="0.6"/>
+    <path d="M928,144 L933.38,149.38 L894.37,177.63 Z" fill="#E8DCC4" opacity="0.88"/>
+    <path d="M928,144 L922.62,138.62 L894.37,177.63 Z" fill="none" stroke="#E8DCC4" stroke-width="0.9" opacity="0.6"/>
+    <path d="M928,144 L922.62,149.38 L894.37,110.37 Z" fill="#E8DCC4" opacity="0.88"/>
+    <path d="M928,144 L933.38,138.62 L894.37,110.37 Z" fill="none" stroke="#E8DCC4" stroke-width="0.9" opacity="0.6"/>
+    <path d="M928,144 L911.6,144 L928,62 Z" fill="#E8DCC4" opacity="0.88"/>
+    <path d="M928,144 L944.4,144 L928,62 Z" fill="none" stroke="#E8DCC4" stroke-width="0.9" opacity="0.6"/>
+    <path d="M928,144 L928,127.6 L1010,144 Z" fill="#E8DCC4" opacity="0.88"/>
+    <path d="M928,144 L928,160.4 L1010,144 Z" fill="none" stroke="#E8DCC4" stroke-width="0.9" opacity="0.6"/>
+    <path d="M928,144 L944.4,144 L928,226 Z" fill="#E8DCC4" opacity="0.88"/>
+    <path d="M928,144 L911.6,144 L928,226 Z" fill="none" stroke="#E8DCC4" stroke-width="0.9" opacity="0.6"/>
+    <path d="M928,144 L928,160.4 L846,144 Z" fill="#E8DCC4" opacity="0.88"/>
+    <path d="M928,144 L928,127.6 L846,144 Z" fill="none" stroke="#E8DCC4" stroke-width="0.9" opacity="0.6"/>
+    <circle cx="928" cy="144" r="3.2" fill="#0A1A2A" stroke="#E8DCC4" stroke-width="1"/>
+    <text x="928" y="32" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-style="italic" fill="#E8DCC4" opacity="0.8">N</text>
+
+    <!-- the light this chart is named for -->
+    <g>
+      <circle cx="708" cy="140" r="30" fill="url(#flare)" opacity="0.5">
+        <animate attributeName="opacity" values="0.25;0.95;0.25;0.95;0.25;0.25;0.25;0.25" dur="6s" repeatCount="indefinite"/>
+        <animate attributeName="r" values="22;38;22;38;22;22;22;22" dur="6s" repeatCount="indefinite"/>
+      </circle>
+      <path d="M708,133 L708,123 M712.95,135.05 L720.02,127.98 M715,140 L725,140 M712.95,144.95 L720.02,152.02 M708,147 L708,157 M703.05,144.95 L695.98,152.02 M701,140 L691,140 M703.05,135.05 L695.98,127.98" stroke="#E0559A" stroke-width="1.3" opacity="0.85" fill="none"/>
+      <circle cx="708" cy="140" r="5" fill="#E0559A"/>
+    </g>
+    <text x="728" y="176" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#E0559A" opacity="0.92" letter-spacing="0.6">Fl(2) 24h</text>
+
+    <g fill="none" stroke="#E8DCC4" opacity="0.42">
+      <rect x="13" y="13" width="1174" height="274" stroke-width="1.4"/>
+      <rect x="22" y="22" width="1156" height="256" stroke-width="0.7"/>
+      <path d="M37,13 V22 M37,278 V287 M61,13 V22 M61,278 V287 M85,13 V22 M85,278 V287 M109,13 V22 M109,278 V287 M133,13 V22 M133,278 V287 M157,13 V22 M157,278 V287 M181,13 V22 M181,278 V287 M205,13 V22 M205,278 V287 M229,13 V22 M229,278 V287 M253,13 V22 M253,278 V287 M277,13 V22 M277,278 V287 M301,13 V22 M301,278 V287 M325,13 V22 M325,278 V287 M349,13 V22 M349,278 V287 M373,13 V22 M373,278 V287 M397,13 V22 M397,278 V287 M421,13 V22 M421,278 V287 M445,13 V22 M445,278 V287 M469,13 V22 M469,278 V287 M493,13 V22 M493,278 V287 M517,13 V22 M517,278 V287 M541,13 V22 M541,278 V287 M565,13 V22 M565,278 V287 M589,13 V22 M589,278 V287 M613,13 V22 M613,278 V287 M637,13 V22 M637,278 V287 M661,13 V22 M661,278 V287 M685,13 V22 M685,278 V287 M709,13 V22 M709,278 V287 M733,13 V22 M733,278 V287 M757,13 V22 M757,278 V287 M781,13 V22 M781,278 V287 M805,13 V22 M805,278 V287 M829,13 V22 M829,278 V287 M853,13 V22 M853,278 V287 M877,13 V22 M877,278 V287 M901,13 V22 M901,278 V287 M925,13 V22 M925,278 V287 M949,13 V22 M949,278 V287 M973,13 V22 M973,278 V287 M997,13 V22 M997,278 V287 M1021,13 V22 M1021,278 V287 M1045,13 V22 M1045,278 V287 M1069,13 V22 M1069,278 V287 M1093,13 V22 M1093,278 V287 M1117,13 V22 M1117,278 V287 M1141,13 V22 M1141,278 V287 M1165,13 V22 M1165,278 V287 M13,37 H22 M1178,37 H1187 M13,61 H22 M1178,61 H1187 M13,85 H22 M1178,85 H1187 M13,109 H22 M1178,109 H1187 M13,133 H22 M1178,133 H1187 M13,157 H22 M1178,157 H1187 M13,181 H22 M1178,181 H1187 M13,205 H22 M1178,205 H1187 M13,229 H22 M1178,229 H1187 M13,253 H22 M1178,253 H1187 M13,277 H22 M1178,277 H1187" stroke-width="0.7"/>
+    </g>
+
+    <!-- title cartouche, lower-left -->
+    <rect x="82" y="116" width="54" height="4" rx="2" fill="#E0559A"/>
+    <text x="80" y="172" font-family="Georgia, 'Times New Roman', serif" font-size="60" font-weight="700" fill="#F4EEE0" letter-spacing="0.5">crowsnest</text>
+    <text x="84" y="204" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="500" fill="#8FA6B4" letter-spacing="3.2">RELEASE WATCH · MOBILE STACK · IN DISCORD</text>
+    <text x="84" y="231" font-family="Georgia, 'Times New Roman', serif" font-size="14" font-style="italic" fill="#E0559A" opacity="0.92" letter-spacing="0.3">sights it before it reaches you.</text>
+  </g>
+</svg>
